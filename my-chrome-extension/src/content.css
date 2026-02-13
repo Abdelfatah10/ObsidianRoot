@@ -1,0 +1,7 @@
+/* Obsidian Guard – Content Script Styles */
+/* Banner styles are isolated inside Shadow DOM (content.js). */
+/* This file is kept minimal – only host-level reset needed.  */
+
+#obsidian-guard-banner-host {
+    all: initial !important;
+}
